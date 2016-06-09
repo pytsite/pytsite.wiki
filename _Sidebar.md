@@ -1,1 +1,1 @@
-[[Test/test.md|test1]]
+[[test1|Test/test.md]]
