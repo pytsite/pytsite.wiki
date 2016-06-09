@@ -1,1 +1,0 @@
-# PytSite HTTP API
